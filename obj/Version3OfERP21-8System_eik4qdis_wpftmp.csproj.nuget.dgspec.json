@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Click\\Desktop\\الشريف سيستم\\Local Copy Of Project\\Version 3 Of ERP System\\Version3OfERP21-8System\\Version3OfERP21-8System.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Click\\Desktop\\الشريف سيستم\\Local Copy Of Project\\Version 3 Of ERP System\\Version3OfERP21-8System\\Version3OfERP21-8System.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Click\\Desktop\\الشريف سيستم\\Local Copy Of Project\\Version 3 Of ERP System\\Version3OfERP21-8System\\Version3OfERP21-8System.csproj",
+        "projectName": "Version3OfERP21-8System",
+        "projectPath": "C:\\Users\\Click\\Desktop\\الشريف سيستم\\Local Copy Of Project\\Version 3 Of ERP System\\Version3OfERP21-8System\\Version3OfERP21-8System.csproj",
+        "packagesPath": "C:\\Users\\Click\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Click\\Desktop\\الشريف سيستم\\Local Copy Of Project\\Version 3 Of ERP System\\Version3OfERP21-8System\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Click\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

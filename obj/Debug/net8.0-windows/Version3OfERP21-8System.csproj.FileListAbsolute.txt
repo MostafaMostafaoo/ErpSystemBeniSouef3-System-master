@@ -1,0 +1,248 @@
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Windows\MainWindow.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System_MarkupCompile.cache
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System_MarkupCompile.lref
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Version3OfERP21-8System.exe
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Version3OfERP21-8System.deps.json
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Version3OfERP21-8System.runtimeconfig.json
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Version3OfERP21-8System.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Version3OfERP21-8System.pdb
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\App.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Windows\MainWindow.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.g.resources
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.AssemblyInfoInputs.cache
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.AssemblyInfo.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.csproj.CoreCompileInputs.cache
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\refint\Version3OfERP21-8System.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.pdb
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.genruntimeconfig.cache
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\ref\Version3OfERP21-8System.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\BorderStyles.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\ButtonStyles.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\ComboBoxStyles.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\TextBlockStyles.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\Dashboard.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.csproj.AssemblyReference.cache
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\TableStyles.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\TextBoxStyles.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\MahApps.Metro.IconPacks.Core.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\MahApps.Metro.IconPacks.Material.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Console.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\Dashboard.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3.0BCF16D5.Up2Date
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Theme\BlueTheme.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Theme\BlueTheme1.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Theme\DarkTheme.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Theme\GreenTheme.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Theme\LightTheme.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\UserControls\TitleBar.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\UserControls\TitleBar.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\AbdoStyles.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\DataGridStyles.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\RegionsPage.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\RegionsPage.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\MainRegionPage.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\MainRegionPage.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\SubRegionPage.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\SubRegionPage.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\productsPages.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\productsPages.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\RepresentativeAndCollectorPage.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\RepresentativeAndCollectorPage.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\CollectorPage.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\CollectorPage.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\RepresentativePage.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\RepresentativePage.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\StorekeepersPage.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\StorekeepersPage.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\SuppliersPage.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\SuppliersPage.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\LoginPage.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Language\Strings.ar.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Language\Strings.en.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Language\Strings.FR.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\LoginPage.baml
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\StartPageBeforeLogin.g.cs
+C:\Users\Click\Desktop\الشريف سيستم\Local Copy Of Project\Version 3 Of ERP System\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\StartPageBeforeLogin.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\refint\Version3OfERP21-8System.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.pdb
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Version3OfERP21-8System.exe
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Version3OfERP21-8System.deps.json
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Version3OfERP21-8System.runtimeconfig.json
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Version3OfERP21-8System.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Version3OfERP21-8System.pdb
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\MahApps.Metro.IconPacks.Core.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\MahApps.Metro.IconPacks.Material.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Console.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.csproj.AssemblyReference.cache
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Language\Strings.ar.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Language\Strings.en.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Language\Strings.FR.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\AbdoStyles.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\BorderStyles.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\ButtonStyles.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\ComboBoxStyles.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\DataGridStyles.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\TableStyles.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\TextBlockStyles.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Styles\TextBoxStyles.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Theme\BlueTheme.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Theme\BlueTheme1.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Theme\DarkTheme.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Theme\GreenTheme.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Theme\LightTheme.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\StartPageBeforeLogin.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\LoginPage.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\Dashboard.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\MainRegionPage.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\productsPages.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\RegionsPage.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\SubRegionPage.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\CollectorPage.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\RepresentativeAndCollectorPage.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\RepresentativePage.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\StorekeepersPage.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\SuppliersPage.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\StartPageBeforeLogin.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\UserControls\TitleBar.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Windows\MainWindow.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System_MarkupCompile.cache
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System_MarkupCompile.lref
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\App.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\LoginPage.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\Dashboard.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\MainRegionPage.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\productsPages.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\RegionsPage.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Products\SubRegionPage.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\CollectorPage.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\RepresentativeAndCollectorPage.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\RepresentativePage.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\StorekeepersPage.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\RepresentativeAndCollector\SuppliersPage.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\UserControls\TitleBar.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Windows\MainWindow.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.g.resources
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.AssemblyInfoInputs.cache
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.AssemblyInfo.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.csproj.CoreCompileInputs.cache
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3.0BCF16D5.Up2Date
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Version3OfERP21-8System.genruntimeconfig.cache
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\ref\Version3OfERP21-8System.dll
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Invoices.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Invoices.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Cashinvoice.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Cashinvoice.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Due_bills.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Due_bills.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Return_to_supplier.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Return_to_supplier.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\ruin.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\ruin.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Suppliers_cash.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Suppliers_cash.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Supplier_accounts.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Supplier_accounts.baml
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Stores.g.cs
+C:\Users\mostafa\Downloads\Version3OfERP21-8System\obj\Debug\net8.0-windows\Views\Pages\Invoices_and_supplier\Stores.baml

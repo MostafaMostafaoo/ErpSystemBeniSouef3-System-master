@@ -1,0 +1,854 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\stores.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\stores.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\stores.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\stores.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\suppliers_cash.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\suppliers_cash.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\suppliers_cash.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\suppliers_cash.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\invoices.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\invoices.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\invoices.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\invoices.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\supplier_accounts.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\supplier_accounts.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\due_bills.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\due_bills.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\products\\mainregionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\products\\mainregionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\products\\productspages.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\products\\productspages.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\products\\regionspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\products\\regionspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\cashinvoice.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\cashinvoice.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\supplier_accounts.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\supplier_accounts.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\products\\subregionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\products\\subregionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\representativeandcollector\\collectorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\representativeandcollector\\collectorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\representativeandcollector\\representativeandcollectorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\representativeandcollector\\representativeandcollectorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\representativeandcollector\\representativepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\representativeandcollector\\representativepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\representativeandcollector\\storekeeperspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\representativeandcollector\\storekeeperspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\representativeandcollector\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\representativeandcollector\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\cashinvoice.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\cashinvoice.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\return_to_supplier.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\return_to_supplier.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\ruin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\ruin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\ruin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\ruin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\return_to_supplier.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\return_to_supplier.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\products\\dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\products\\dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\products\\dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\products\\dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\styles\\abdostyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:styles\\abdostyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\styles\\textboxstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:styles\\textboxstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\invoices_and_supplier\\due_bills.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\invoices_and_supplier\\due_bills.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\representativeandcollector\\representativepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\representativeandcollector\\representativepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\products\\mainregionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\products\\mainregionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\representativeandcollector\\representativeandcollectorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\representativeandcollector\\representativeandcollectorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Version3OfERP21-8System.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Version3OfERP21-8System.csproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\products\\regionspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\products\\regionspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\representativeandcollector\\collectorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\representativeandcollector\\collectorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\representativeandcollector\\storekeeperspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\representativeandcollector\\storekeeperspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\pages\\representativeandcollector\\supplierspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\pages\\representativeandcollector\\supplierspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\viewmodel\\commands\\login\\logincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:viewmodel\\commands\\login\\logincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\startpagebeforelogin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\startpagebeforelogin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\startpagebeforelogin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\startpagebeforelogin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\version3oferp21-8system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:version3oferp21-8system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\views\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:views\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\models\\suppliers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:models\\suppliers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\models\\collector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:models\\collector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\models\\storekeepers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:models\\storekeepers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|c:\\users\\mostafa\\downloads\\version3oferp21-8system\\models\\representative.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152105DC-9304-4F40-B5E5-28122F100D2B}|Version3OfERP21-8System.csproj|solutionrelative:models\\representative.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Stores.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Stores.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Stores.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Stores.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Stores.xaml.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAAACAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T10:26:22.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Stores.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Stores.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Stores.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Stores.xaml",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Stores.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-26T10:14:59.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Due_bills.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Due_bills.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Due_bills.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Due_bills.xaml",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Due_bills.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T19:49:41.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Invoices.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Invoices.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Invoices.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Invoices.xaml",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Invoices.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T17:02:12.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Invoices.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Invoices.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Invoices.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Invoices.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Invoices.xaml.cs",
+              "ViewState": "AQIAAFQAAAAAAAAAAAAQwFoAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T17:02:50.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Suppliers_cash.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Suppliers_cash.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Suppliers_cash.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Suppliers_cash.xaml",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Suppliers_cash.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-26T08:11:53.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Suppliers_cash.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Suppliers_cash.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Suppliers_cash.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Suppliers_cash.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Suppliers_cash.xaml.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAiwBsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T08:15:28.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainRegionPage.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\MainRegionPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Products\\MainRegionPage.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\MainRegionPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\Products\\MainRegionPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T02:17:18.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "productsPages.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\productsPages.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Products\\productsPages.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\productsPages.xaml",
+              "RelativeToolTip": "Views\\Pages\\Products\\productsPages.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T16:52:58.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegionsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\RegionsPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Products\\RegionsPage.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\RegionsPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\Products\\RegionsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T02:03:26.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Supplier_accounts.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Supplier_accounts.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Supplier_accounts.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Supplier_accounts.xaml",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Supplier_accounts.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-26T08:51:04.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Cashinvoice.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Cashinvoice.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Cashinvoice.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Cashinvoice.xaml",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Cashinvoice.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T18:03:27.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AQIAAIsUAAAAAAAAAADgv5UUAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-08-26T10:02:06.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Supplier_accounts.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Supplier_accounts.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Supplier_accounts.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Supplier_accounts.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Supplier_accounts.xaml.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAuwCQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T08:58:43.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SubRegionPage.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\SubRegionPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Products\\SubRegionPage.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\SubRegionPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\Products\\SubRegionPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T16:54:28.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CollectorPage.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\CollectorPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\RepresentativeAndCollector\\CollectorPage.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\CollectorPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\RepresentativeAndCollector\\CollectorPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T02:32:05.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RepresentativeAndCollectorPage.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\RepresentativeAndCollectorPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\RepresentativeAndCollector\\RepresentativeAndCollectorPage.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\RepresentativeAndCollectorPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\RepresentativeAndCollector\\RepresentativeAndCollectorPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T02:05:05.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RepresentativePage.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\RepresentativePage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\RepresentativeAndCollector\\RepresentativePage.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\RepresentativePage.xaml",
+              "RelativeToolTip": "Views\\Pages\\RepresentativeAndCollector\\RepresentativePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T03:19:23.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StorekeepersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\StorekeepersPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\RepresentativeAndCollector\\StorekeepersPage.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\StorekeepersPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\RepresentativeAndCollector\\StorekeepersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T03:39:31.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SuppliersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\SuppliersPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\RepresentativeAndCollector\\SuppliersPage.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\SuppliersPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\RepresentativeAndCollector\\SuppliersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T03:52:18.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Cashinvoice.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Cashinvoice.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Cashinvoice.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Cashinvoice.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Cashinvoice.xaml.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAxwB0AAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T18:06:11.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Return_to_supplier.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Return_to_supplier.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Return_to_supplier.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Return_to_supplier.xaml",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Return_to_supplier.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T21:26:52.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ruin.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\ruin.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\ruin.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\ruin.xaml",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\ruin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-26T07:53:07.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ruin.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\ruin.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\ruin.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\ruin.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\ruin.xaml.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAQwB8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T07:58:25.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Return_to_supplier.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Return_to_supplier.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Return_to_supplier.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Return_to_supplier.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Return_to_supplier.xaml.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAQwB0AAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T21:27:31.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Dashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\Dashboard.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Products\\Dashboard.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\Dashboard.xaml",
+              "RelativeToolTip": "Views\\Pages\\Products\\Dashboard.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T02:10:49.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Dashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\Dashboard.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Products\\Dashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\Dashboard.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Products\\Dashboard.xaml.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAcwDkAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T02:11:12.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AbdoStyles.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Styles\\AbdoStyles.xaml",
+              "RelativeDocumentMoniker": "Styles\\AbdoStyles.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Styles\\AbdoStyles.xaml",
+              "RelativeToolTip": "Styles\\AbdoStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T13:34:17.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TextBoxStyles.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Styles\\TextBoxStyles.xaml",
+              "RelativeDocumentMoniker": "Styles\\TextBoxStyles.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Styles\\TextBoxStyles.xaml",
+              "RelativeToolTip": "Styles\\TextBoxStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T20:32:40.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SuppliersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\SuppliersPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\RepresentativeAndCollector\\SuppliersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\SuppliersPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\RepresentativeAndCollector\\SuppliersPage.xaml.cs",
+              "ViewState": "AQIAADYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:55:15.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LoginCommand.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\ViewModel\\Commands\\Login\\LoginCommand.cs",
+              "RelativeDocumentMoniker": "ViewModel\\Commands\\Login\\LoginCommand.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\ViewModel\\Commands\\Login\\LoginCommand.cs",
+              "RelativeToolTip": "ViewModel\\Commands\\Login\\LoginCommand.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:31:16.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "StartPageBeforeLogin.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\StartPageBeforeLogin.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\StartPageBeforeLogin.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\StartPageBeforeLogin.xaml.cs",
+              "RelativeToolTip": "Views\\StartPageBeforeLogin.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwA8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:35:55.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAnwCEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:20:02.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "Views\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T15:09:45.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RepresentativeAndCollectorPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\RepresentativeAndCollectorPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\RepresentativeAndCollector\\RepresentativeAndCollectorPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\RepresentativeAndCollectorPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\RepresentativeAndCollector\\RepresentativeAndCollectorPage.xaml.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAA2wBwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T02:08:21.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MainRegionPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\MainRegionPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Products\\MainRegionPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\MainRegionPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Products\\MainRegionPage.xaml.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:47:02.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Version3OfERP21-8System.csproj.user",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Version3OfERP21-8System.csproj.user",
+              "RelativeDocumentMoniker": "Version3OfERP21-8System.csproj.user",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Version3OfERP21-8System.csproj.user",
+              "RelativeToolTip": "Version3OfERP21-8System.csproj.user",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2025-08-25T16:31:08.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RegionsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\RegionsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Products\\RegionsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Products\\RegionsPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Products\\RegionsPage.xaml.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAACoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:48:10.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CollectorPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\CollectorPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\RepresentativeAndCollector\\CollectorPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\CollectorPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\RepresentativeAndCollector\\CollectorPage.xaml.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T02:37:13.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "StorekeepersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\StorekeepersPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\RepresentativeAndCollector\\StorekeepersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\StorekeepersPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\RepresentativeAndCollector\\StorekeepersPage.xaml.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:42:20.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Due_bills.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Due_bills.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\Invoices_and_supplier\\Due_bills.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\Invoices_and_supplier\\Due_bills.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\Invoices_and_supplier\\Due_bills.xaml.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAxwCAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:50:36.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RepresentativePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\RepresentativePage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\RepresentativeAndCollector\\RepresentativePage.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Pages\\RepresentativeAndCollector\\RepresentativePage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\RepresentativeAndCollector\\RepresentativePage.xaml.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAqwEEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:24:12.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "StartPageBeforeLogin.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\StartPageBeforeLogin.xaml",
+              "RelativeDocumentMoniker": "Views\\StartPageBeforeLogin.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\StartPageBeforeLogin.xaml",
+              "RelativeToolTip": "Views\\StartPageBeforeLogin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T15:32:15.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:07:32.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Version3OfERP21-8System.csproj",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Version3OfERP21-8System.csproj",
+              "RelativeDocumentMoniker": "Version3OfERP21-8System.csproj",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Version3OfERP21-8System.csproj",
+              "RelativeToolTip": "Version3OfERP21-8System.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-24T15:19:47.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Windows\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Windows\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Views\\Windows\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Views\\Windows\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAnwA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:07:22.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-24T15:03:27.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Suppliers.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Models\\Suppliers.cs",
+              "RelativeDocumentMoniker": "Models\\Suppliers.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Models\\Suppliers.cs",
+              "RelativeToolTip": "Models\\Suppliers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T02:09:29.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Collector.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Models\\Collector.cs",
+              "RelativeDocumentMoniker": "Models\\Collector.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Models\\Collector.cs",
+              "RelativeToolTip": "Models\\Collector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T02:03:51.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Storekeepers.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Models\\Storekeepers.cs",
+              "RelativeDocumentMoniker": "Models\\Storekeepers.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Models\\Storekeepers.cs",
+              "RelativeToolTip": "Models\\Storekeepers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T02:09:32.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Representative.cs",
+              "DocumentMoniker": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Models\\Representative.cs",
+              "RelativeDocumentMoniker": "Models\\Representative.cs",
+              "ToolTip": "C:\\Users\\mostafa\\Downloads\\Version3OfERP21-8System\\Models\\Representative.cs",
+              "RelativeToolTip": "Models\\Representative.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T02:04:05.094Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1304,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
